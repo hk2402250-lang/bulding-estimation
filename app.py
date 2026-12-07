@@ -1,0 +1,1 @@
+!pip install -q groq streamlit pyngrok pillow
